@@ -1,0 +1,53 @@
+doc_id,arxiv_id,titulo,url
+D01,1912.03627,A Multi Purpose and Large Scale Speech Corpus in Persian and English for Speaker and Speech Recognition: The Deepmine Database,https://arxiv.org/abs/1912.03627
+D02,1903.07406,Automatic Classification of Pathology Reports using TF-IDF Features,https://arxiv.org/abs/1903.07406
+D03,2001.02885,Resolving the Scope of Speculation and Negation using Transformer-Based Architectures,https://arxiv.org/abs/2001.02885
+D04,1903.11283,Grammatical Error Correction and Style Transfer via Zero-shot Monolingual Translation,https://arxiv.org/abs/1903.11283
+D05,1701.05574,Harnessing Cognitive Features for Sarcasm Detection,https://arxiv.org/abs/1701.05574
+D06,1910.03634,Prose for a Painting,https://arxiv.org/abs/1910.03634
+D07,1907.01468,How we do things with words: Analyzing text as social and cultural data,https://arxiv.org/abs/1907.01468
+D08,1601.02403,Argumentation Mining in User-Generated Web Discourse,https://arxiv.org/abs/1601.02403
+D09,1905.10851,When to reply? Context Sensitive Models to Predict Instructor Interventions in MOOC Forums,https://arxiv.org/abs/1905.10851
+D10,1709.10367,Structured Embedding Models for Grouped Data,https://arxiv.org/abs/1709.10367
+D11,1809.01541,Copenhagen at CoNLL--SIGMORPHON 2018: Multilingual Inflection in Context with Explicit Morphosyntactic Decoding,https://arxiv.org/abs/1809.01541
+D12,1911.07555,Short Text Language Identification for Under Resourced Languages,https://arxiv.org/abs/1911.07555
+D13,1910.06592,FacTweet: Profiling Fake News Twitter Accounts,https://arxiv.org/abs/1910.06592
+D14,1908.09246,Open Event Extraction from Online Text using a Generative Adversarial Network,https://arxiv.org/abs/1908.09246
+D15,1703.04001,Language Use Matters: Analysis of the Linguistic Structure of Question Texts Can Characterize Answerability in Quora,https://arxiv.org/abs/1703.04001
+D16,2002.01320,CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus,https://arxiv.org/abs/2002.01320
+D17,1902.09243,Pretraining-Based Natural Language Generation for Text Summarization,https://arxiv.org/abs/1902.09243
+D18,1910.07601,Contextual Joint Factor Acoustic Embeddings,https://arxiv.org/abs/1910.07601
+D19,1905.07791,Predicting Annotation Difficulty to Improve Task Routing and Model Performance for Biomedical Information Extraction,https://arxiv.org/abs/1905.07791
+D20,1611.08661,Knowledge Graph Representation with Jointly Structural and Textual Encoding,https://arxiv.org/abs/1611.08661
+D21,1709.05036,Query-based Attention CNN for Text Similarity Map,https://arxiv.org/abs/1709.05036
+D22,1705.04153,Dynamic Compositional Neural Networks over Tree Structure,https://arxiv.org/abs/1705.04153
+D23,1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,https://arxiv.org/abs/1908.10084
+D24,1611.04798,Toward Multilingual Neural Machine Translation with Universal Encoder and Decoder,https://arxiv.org/abs/1611.04798
+D25,2002.03407,Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis,https://arxiv.org/abs/2002.03407
+D26,1909.01296,PolyResponse: A Rank-based Approach to Task-Oriented Dialogue with Application in Restaurant Search and Booking,https://arxiv.org/abs/1909.01296
+D27,1901.10133,Structuring an unordered text document,https://arxiv.org/abs/1901.10133
+D28,1706.01678,Text Summarization using Abstract Meaning Representation,https://arxiv.org/abs/1706.01678
+D29,1801.02073,Analysis of Wikipedia-based Corpora for Question Answering,https://arxiv.org/abs/1801.02073
+D30,1909.01383,Context-Aware Monolingual Repair for Neural Machine Translation,https://arxiv.org/abs/1909.01383
+D31,1905.11268,Combating Adversarial Misspellings with Robust Word Recognition,https://arxiv.org/abs/1905.11268
+D32,1612.02482,Improving the Performance of Neural Machine Translation Involving Morphologically Rich Languages,https://arxiv.org/abs/1612.02482
+D33,2001.05865,Ensemble based discriminative models for Visual Dialog Challenge 2018,https://arxiv.org/abs/2001.05865
+D34,1802.06024,Towards a Continuous Knowledge Learning Engine for Chatbots,https://arxiv.org/abs/1802.06024
+D35,1906.01040,A Surprising Density of Illusionable Natural Speech,https://arxiv.org/abs/1906.01040
+D36,1605.06083,Stereotyping and Bias in the Flickr30K Dataset,https://arxiv.org/abs/1605.06083
+D37,1901.01010,A Joint Model for Multimodal Document Quality Assessment,https://arxiv.org/abs/1901.01010
+D38,1707.06806,Shallow reading with Deep Learning: Predicting popularity of online content using only its title,https://arxiv.org/abs/1707.06806
+D39,2001.03131,Offensive Language Detection: A Comparative Analysis,https://arxiv.org/abs/2001.03131
+D40,1706.09673,Improving Distributed Representations of Tweets - Present and Future,https://arxiv.org/abs/1706.09673
+D41,1910.05603,VAIS ASR: Building a conversational speech recognition system using language model combination,https://arxiv.org/abs/1910.05603
+D42,1906.10225,Compound Probabilistic Context-Free Grammars for Grammar Induction,https://arxiv.org/abs/1906.10225
+D43,1804.11346,A Portuguese Native Language Identification Dataset,https://arxiv.org/abs/1804.11346
+D44,2001.07786,Shared Task: Lexical Semantic Change Detection in German,https://arxiv.org/abs/2001.07786
+D45,1804.00720,Simple and Effective Semi-Supervised Question Answering,https://arxiv.org/abs/1804.00720
+D46,1912.01852,PitchNet: Unsupervised Singing Voice Conversion with Pitch Adversarial Network,https://arxiv.org/abs/1912.01852
+D47,1907.03187,Applying a Pre-trained Language Model to Spanish Twitter Humor Prediction,https://arxiv.org/abs/1907.03187
+D48,1810.05241,Generating Diverse Numbers of Diverse Keyphrases,https://arxiv.org/abs/1810.05241
+D49,1908.07195,ARAML: A Stable Adversarial Training Framework for Text Generation,https://arxiv.org/abs/1908.07195
+D50,1802.00396,Disunited Nations? A Multiplex Network Approach to Detecting Preference Affinity Blocs using Texts and Votes,https://arxiv.org/abs/1802.00396
+D51,1802.08636,Ranking Sentences for Extractive Summarization with Reinforcement Learning,https://arxiv.org/abs/1802.08636
+D52,2004.04721,Translation Artifacts in Cross-lingual Transfer Learning,https://arxiv.org/abs/2004.04721
